@@ -4,34 +4,36 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-2%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-3-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 2 | Math |
+| **Level 1** | 3 | Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 1 solution
+- **PYTHON3**: 2 solutions
 - **PYTHON**: 1 solution
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.8-read-and-print-message) |
 | 2026-12-18 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (2 Problems)</b></summary>
+<summary><b>Level 1 (3 Problems)</b></summary>
 
-#### Math (2)
+#### Math (3)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
+- [Q0.8 - Read and Print Message](./Problems/Level-1/Math/Q0.8-read-and-print-message) — `Beginner` (python3)
 - [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) — `Beginner` (python3)
 
 </details>
